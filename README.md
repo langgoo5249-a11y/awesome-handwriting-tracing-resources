@@ -27,7 +27,6 @@ They can be useful for practicing names, spelling words, vocabulary, short sente
 | Resource | Description |
 |---|---|
 | [WriteAndTrace](https://writeandtrace.com/) | Online handwriting worksheet generator with name tracing, alphabet practice, cursive worksheets, number tracing, sight words, and sentence tracing. |
-| [Letterpaths](https://www.robinlinacre.com/letterpaths/index.html) | Free handwriting worksheet generators and browser-based handwriting practice tools, including letter formation and joined writing. |
 | [Common Core Sheets](https://www.commoncoresheets.com/) | Worksheet resources covering cursive writing and other educational practice activities. |
 
 ## Alphabet & Letter Tracing
